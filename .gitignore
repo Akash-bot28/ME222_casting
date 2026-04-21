@@ -1,0 +1,8 @@
+# object files
+*.o
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.gz
+*.toc
