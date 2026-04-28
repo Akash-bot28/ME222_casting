@@ -11,7 +11,7 @@ using namespace std;
 
 int main(){
     //Material property(Lead)
-    double k_s = 35.0;      // W/(m.k)
+    double k_s = 35.0;      // W/(m.k)  Thermal conductivity
     double k_l = 16.0;  
 
     double rho_s = 11340.0; // kg/m^3
@@ -20,10 +20,10 @@ int main(){
     double C_s = 125;        // J/kg.k
     double C_l = 150;        // J/kg.k
 
-    double alpha_s = k_s/(rho_s*C_s);                        
+    double alpha_s = k_s/(rho_s*C_s);    thermal diffusivity                     
     double alpha_l = k_l/(rho_l*C_l);
 
-    double Lh = 2.45e4;   // J/kg
+    double Lh = 2.45e4;   // J/kg   Latent heat of fusion
 
     double T_r = 293.0;    //K
     double T_m = 600.65; 

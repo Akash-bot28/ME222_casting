@@ -37,4 +37,6 @@ def update(frame):
 
 ani = FuncAnimation(fig, update, frames=len(time), interval=50)
 
+ani.save("heat_map.gif", writer="pillow", fps=30)
+
 plt.show()

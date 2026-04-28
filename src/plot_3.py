@@ -32,4 +32,8 @@ def update(frame):
 # -------- ANIMATION --------
 ani = FuncAnimation(fig, update, frames=len(time), interval=30)
 
+# -------- SAVE ANIMATION --------
+#ani.save("solidification.gif", writer="pillow", fps=30)
+ani.save("solidification.mp4", fps=30, dpi=200)
+
 plt.show()
